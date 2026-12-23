@@ -10,7 +10,7 @@ on:
 jobs:
   check-be-api-changes:
     name: Check API Changes
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 15
     steps:
       - name: Checkout source
