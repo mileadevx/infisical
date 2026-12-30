@@ -4,7 +4,7 @@ on: [workflow_dispatch]
 jobs:
   patroni-image:
     name: Build patroni
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: ☁️ Checkout source
         uses: actions/checkout@v3

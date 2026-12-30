@@ -9,7 +9,7 @@ on:
 jobs:
   be-report:
     name: Backend test report
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
 
     steps:
       - uses: actions/checkout@v2
